@@ -1,0 +1,20 @@
+[
+  {
+    "id": "customer-1",
+    "storeName": "ICA Nära Solrosen",
+    "phoneNumber": "0701234567",
+    "email": "ica.solrosen@test.se",
+    "contactPerson": "Anna Andersson",
+    "address": "Storgatan 12, 111 22 Stockholm",
+    "billingAddress": "Box 100, 111 22 Stockholm"
+  },
+  {
+    "id": "customer-2",
+    "storeName": "Coop Torget",
+    "phoneNumber": "0707654321",
+    "email": "coop.torget@test.se",
+    "contactPerson": "Johan Karlsson",
+    "address": "Torggatan 5, 172 31 Sundbyberg",
+    "billingAddress": "Box 55, 172 31 Sundbyberg"
+  }
+]

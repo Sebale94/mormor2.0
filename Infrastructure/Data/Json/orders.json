@@ -1,0 +1,39 @@
+[
+  {
+    "id": "order-1",
+    "orderDate": "2026-05-05",
+    "orderNumber": "ORD-1001",
+    "customerId": "customer-1",
+    "orderItems": [
+      {
+        "id": "orderitem-1",
+        "productId": "product-1",
+        "amount": 10,
+        "price": 25,
+        "totalPrice": 250
+      },
+      {
+        "id": "orderitem-2",
+        "productId": "product-2",
+        "amount": 20,
+        "price": 18,
+        "totalPrice": 360
+      }
+    ]
+  },
+  {
+    "id": "order-2",
+    "orderDate": "2026-05-05",
+    "orderNumber": "ORD-1002",
+    "customerId": "customer-2",
+    "orderItems": [
+      {
+        "id": "orderitem-3",
+        "productId": "product-3",
+        "amount": 8,
+        "price": 35,
+        "totalPrice": 280
+      }
+    ]
+  }
+]

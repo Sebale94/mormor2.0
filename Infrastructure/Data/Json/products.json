@@ -1,0 +1,29 @@
+[
+  {
+    "id": "product-1",
+    "productName": "Semla",
+    "price": 25,
+    "weight": 150,
+    "packageSize": 2,
+    "expireDate": "2026-05-08",
+    "produced": "2026-05-05"
+  },
+  {
+    "id": "product-2",
+    "productName": "Kanelbulle",
+    "price": 18,
+    "weight": 100,
+    "packageSize": 4,
+    "expireDate": "2026-05-10",
+    "produced": "2026-05-05"
+  },
+  {
+    "id": "product-3",
+    "productName": "Rågbröd",
+    "price": 35,
+    "weight": 500,
+    "packageSize": 1,
+    "expireDate": "2026-05-12",
+    "produced": "2026-05-05"
+  }
+]

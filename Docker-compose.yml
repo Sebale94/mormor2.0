@@ -1,0 +1,33 @@
+services:
+  mysql:
+    build:
+      context: .
+      dockerfile: Dockerfile.mysql
+    container_name: mormors_mysql
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: mormors_db
+      MYSQL_USER: mormor
+      MYSQL_PASSWORD: password
+    ports:
+      - "3306:3306"
+    volumes:
+      - mormors_mysql_data:/var/lib/mysql
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.mysql
+    container_name: mormors_api
+    restart: always
+    depends_on:
+      - mysql
+    ports:
+      - "5072:8080"
+    environment:
+      ASPNETCORE_URLS: http://+:8080
+      ConnectionStrings__MySqlConnection: server=mysql;port=3306;database=mormors_db;user=mormor;password=password
+
+volumes:
+  mormors_mysql_data:
